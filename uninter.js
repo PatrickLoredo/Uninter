@@ -2117,7 +2117,7 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
                         ${disciplina.nome}&nbsp;&nbsp;
 
                         <span class="bg-secondary text-light px-3 py-1 uppercase tamanho07 rounded-pill">
-                        ${totalAnotacoesMateria} ${totalAnotacoesMateria === 1 ? 'Anotação' : 'Anotações'}
+                        ${totalAnotacoesMateria}
                     </span>
                     </button>
                     
