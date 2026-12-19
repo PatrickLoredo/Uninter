@@ -2114,11 +2114,19 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
                         data-bs-target="#${idCollapseDisciplina}"
                         aria-expanded="false"
                         aria-controls="${idCollapseDisciplina}">
-                        ${disciplina.nome}&nbsp;&nbsp;
 
-                        <span class="bg-light px-2 py-1 fw-bold text-dark uppercase tamanho08 rounded-pill">
-                        ${totalAnotacoesMateria}
-                    </span>
+                        <div class="row text-center">
+                            <div class="col">
+                            <i class="fa fa-book-open text-light"></i>&nbsp;&nbsp;
+                                ${disciplina.nome}&nbsp;&nbsp;
+                            </div>
+                            <div class="col-auto">
+                                <span class="bg-light px-2 py-1 fw-bold text-dark uppercase tamanho07 rounded-pill">
+                                    ${totalAnotacoesMateria}
+                                </span>
+                            </div>
+                        </div>
+                        
                     </button>
                     
                 </div>
