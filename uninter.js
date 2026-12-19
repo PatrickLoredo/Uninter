@@ -2115,9 +2115,9 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
                         aria-expanded="false"
                         aria-controls="${idCollapseDisciplina}">
 
-                        <div class="row text-center">
-                            <div class="col">
-                            <i class="fa fa-book-open text-light"></i>&nbsp;&nbsp;
+                        <div class="row">
+                            <div class="col text-start">
+                                <i class="fa fa-book-open text-light"></i>&nbsp;&nbsp;
                                 ${disciplina.nome}&nbsp;&nbsp;
                             </div>
                             <div class="col-auto">
