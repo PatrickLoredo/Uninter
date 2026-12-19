@@ -2105,7 +2105,7 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
             <div class="row">
                 <div class="col">
                     <button
-                        class="btn btn-danger rounded-pill w-100 w-lg-25 py-2 mb-2 uppercase"
+                        class="text-end btn btn-danger rounded-pill w-100 w-lg-25 py-2 mb-2 uppercase"
                         style="font-size: 0.8rem"
                         type="button"
                         id="btnDanger_${disciplina.nome}"
