@@ -1196,8 +1196,6 @@ function populaListaButtonTecnologias() {
     campoInputCadastrosFullstack.innerHTML = '';
 
     for (let i = 0; i < arrayTecnologiasADS.length; i++) {
-
-
         let mensagemPopular = `
             <div class="col-md-6 col-sm-12 mb-2">
                 <div class="input-group">
@@ -1240,7 +1238,6 @@ function populaListaButtonTecnologias() {
         }
     }
 }
-
 
 /*======================================== FUNÇÕES DISCIPLINAS ========================================*/
 /*=====================================================================================================*/
@@ -1287,7 +1284,7 @@ function salvarNovaDisciplina() {
 
 }
 
-// POPULA LISTA DE BUTTONS DE ACORDO COM ARRAY [OK]
+// POPULA LISTA DE BUTTONS DE DISCIPLINAS CADASTRADAS DE ACORDO COM ARRAY [OK]
 function populaListaButtonDisciplinas() {
     const camposPeriodo = [
         document.getElementById('alert1Periodo'),
@@ -2095,6 +2092,15 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
         const idCampoAnotacoes =
             `exibeTodasAnotacoes_${periodo}_${i}`;
 
+        let totalAnotacoesMateria = 0;
+        for(let j = 0; j < arrayAnotacoesADS.length; j++) {
+            const anotacao = arrayAnotacoesADS[j];
+
+            if(anotacao.disciplina === disciplina.nome && Number(anotacao.periodo) === periodo) {
+                totalAnotacoesMateria++;
+            }
+        }
+
         campoPeriodo.innerHTML += `
             <div class="row">
                 <div class="col">
@@ -2108,11 +2114,13 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
                         data-bs-target="#${idCollapseDisciplina}"
                         aria-expanded="false"
                         aria-controls="${idCollapseDisciplina}">
-                        ${disciplina.nome}
-                    </button>
-                    <span id="tollIcon_${disciplina.nome}" class="tollIcon">
-                        
+                        ${disciplina.nome}&nbsp;&nbsp;
+
+                        <span class="bg-secondary text-light px-3 py-1 uppercase tamanho07 rounded-pill">
+                        ${totalAnotacoesMateria} ${totalAnotacoesMateria === 1 ? 'Anotação' : 'Anotações'}
                     </span>
+                    </button>
+                    
                 </div>
             </div>
 
