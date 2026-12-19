@@ -2116,7 +2116,7 @@ function populaAnotacoesPorPeriodo(periodoSelecionado) {
                         aria-controls="${idCollapseDisciplina}">
                         ${disciplina.nome}&nbsp;&nbsp;
 
-                        <span class="bg-secondary text-light px-3 py-1 uppercase tamanho07 rounded-pill">
+                        <span class="bg-light px-2 py-1 fw-bold text-dark uppercase tamanho08 rounded-pill">
                         ${totalAnotacoesMateria}
                     </span>
                     </button>
